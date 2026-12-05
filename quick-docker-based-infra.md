@@ -93,6 +93,7 @@ server2 | SUCCESS => {
     "changed": false,
     "ping": "pong"
 }
+
 ```
 Great! Your control node/machine is now actively communicating with the two managed node/containers. The next logical step is to write your first *Ansible Playbook*, which will allow you to simultaneously install and configure something on both machines (for example, an Nginx web server with a custom homepage).
 
